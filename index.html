@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Market</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h1>Smart Market</h1>
+    <input type="text" id="qidiruv" placeholder="Mahsulot qidirish...">
+    <button id="temaTugma" class="navTugma">🌙 Dark</button>
+    <button id="savatTugma" class="navTugma asosiyTugma">🛒 Savatcha <span id="savatSoni" class="son">0</span></button>
+  </nav>
+
+  <!-- KATEGORIYA + SARALASH -->
+  <div class="boshqaruv">
+    <div id="kategoriyaQuti"></div>
+    <select id="saralash">
+      <option value="default">Saralash: standart</option>
+      <option value="arzon">Narxi arzondan qimmatga</option>
+      <option value="qimmat">Narxi qimmatdan arzonga</option>
+      <option value="reyting">Reyting bo'yicha</option>
+    </select>
+  </div>
+
+  <!-- MAHSULOTLAR + SAVATCHA -->
+  <div class="asosiy">
+    <div id="mahsulotQuti"></div>
+
+    <aside id="savatPanel">
+      <h2>Savatcha</h2>
+      <div id="savatRoyxat"></div>
+      <div class="jamiQator">
+        <span>Jami:</span>
+        <b id="jami">0 so'm</b>
+      </div>
+      <button id="buyurtmaTugma">Buyurtma berish</button>
+    </aside>
+  </div>
+
+  <!-- BUYURTMA FORMASI -->
+  <div id="modal" class="yashirin">
+    <div class="modalIchi">
+      <div id="formaQism">
+        <h2>Buyurtma berish</h2>
+
+        <label for="ism">Ism</label>
+        <input type="text" id="ism" placeholder="Ismingiz">
+
+        <label for="telefon">Telefon raqam</label>
+        <input type="text" id="telefon" placeholder="+998 90 123 45 67">
+
+        <label for="manzil">Manzil</label>
+        <input type="text" id="manzil" placeholder="Shahar, ko'cha, uy">
+
+        <p id="xato"></p>
+
+        <div class="modalTugmalar">
+          <button id="yopTugma" class="ikkinchi">Bekor qilish</button>
+          <button id="yuborTugma">Tasdiqlash</button>
+        </div>
+      </div>
+
+      <div id="natijaQism" class="yashirin">
+        <h2>✓ Buyurtmangiz qabul qilindi!</h2>
+        <p>Tez orada siz bilan bog'lanamiz.</p>
+        <p>Savatcha tozalandi.</p>
+        <button id="natijaYopTugma">Yopish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTIFICATION -->
+  <div id="bildirish"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
